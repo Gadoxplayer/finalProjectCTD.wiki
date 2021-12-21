@@ -281,7 +281,7 @@ Sprint 3:
 - Preparar la presentación del proyecto con anticipación
 - Repasar lo logrado en cada área con anticipación
 
-**5. Bitácora del proyecto:**
+**5. Bitácora del proyecto**
 --
 
 Link hacia el documento [Organización del Proyecto](https://docs.google.com/spreadsheets/d/1CbtY9FhWGih2izDKOXUD3bgXL2-WAgOLne7mCCwErJA/edit#gid=1970557665)
