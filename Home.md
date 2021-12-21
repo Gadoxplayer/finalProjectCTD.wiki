@@ -53,7 +53,7 @@ Welcome to the finalProjectCTD wiki!
 
 8. Presentacion final
 
-**1. Resumen del proyecto:**
+**1. Resumen del proyecto**
 --
 
 Como estudiantes de la carrera Certified Tech Developer la cual es desarrollada por Digital House, Mercado Libre y Globant, adquirimos amplios conocimientos técnicos en diversas áreas del desarrollo web, informática, bases de datos, testing; y una serie de Soft Skills fundamentales para desempeñarse en equipos de trabajo y en el mercado laboral. 
@@ -83,12 +83,12 @@ Con el rol de administrador se puede acceder al área de administración de los 
 - Url de imágenes del automóvil
 - Politicas de reserva
 
-**2. Objetivo del proyecto:**
+**2. Objetivo del proyecto**
 --
 
 Poner en práctica todos los conocimientos técnicos y Soft Skills que fuimos adquiriendo en el transcurso de la carrera, mediante el trabajo en equipo y el empleo de la metodología Scrum; persiguiendo el fin de crear un sistema titulado Digital Booking, mediante el cual se deberá abarcar todas las áreas de estudio vistas durante la carrera CTD (Certified Tech Developer), Bases de datos, Infraestructura, Testing, Desarrollo Front end, Back end.
 
-**3. Equipo:**
+**3. Equipo**
 --
 
 Nombre del integrante: **Andrea Orozco Ramírez**
@@ -185,7 +185,7 @@ Durante los 4 sprints me desempeñé mayormente en realizar la lógica Backend s
 > | Bases de datos | :large_blue_circle: :white_circle:   :white_circle: |
 >
 
-**4. Metodología de trabajo:**
+**4. Metodología de trabajo**
 --
 
 4.1 Metodologia Scrum:
@@ -332,7 +332,7 @@ La estimación de la duración de las tareas respecto a la duración real de las
 --
 Link a [Tecnologías Usadas](https://docs.google.com/spreadsheets/d/1t7sM5j9Usg17kzqePbg_Jdvm3Q8y0nuBiqYKiMJMJdk/edit#gid=0)
 
-**7. Documentación técnica del proyecto:**
+**7. Documentación técnica del proyecto**
 --
 
 **7.1. Ambiente de desarrollo:**
@@ -429,6 +429,6 @@ b. Correr el proyecto desde el IDE IntelliJ Idea, con “Run”, ya que la confi
 
 [Reporte de testing](https://docs.google.com/document/d/1fLk6Zoznm_V2Lst7xhyshBHNKOMorNFI52H9EYoLcG8/edit#)
 
-**8. Presentacion final:**
+**8. Presentacion final**
 --
 Presentacion final [DigiBooking Autos](https://www.canva.com/design/DAExm6Q9scU/nNAAYQi7HqeqBCg3S2eUcA/view?utm_content=DAExm6Q9scU&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton#16)
